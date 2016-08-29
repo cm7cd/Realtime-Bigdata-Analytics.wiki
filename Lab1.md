@@ -4,19 +4,8 @@ In this tutorial, I have worked on spark word count i.e. we need to count the nu
 **Input**
 you. hi hi h i hi h i h Hi hello. How are you? I'm good! How about you?
 
-**Output**
-(are,1)
-(hello.,1)
-(good!,1)
-(about,1)
-(you.,1)
-(I'm,1)
-(Hi,1)
-(you?,2)
-(How,2)
-(i,2)
-(h,3)
-(hi,3)
+**Output Screenshot**
+https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab1/Documentation/Lab1Output.PNG
 
 **Tools and Technologies used**
 Scala, SBT, IntelliJ
