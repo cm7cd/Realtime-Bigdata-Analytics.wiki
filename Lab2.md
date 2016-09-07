@@ -18,6 +18,7 @@ Student10,93
 https://github.com/cm7cd/Realtime-Bigdata-Analytics/tree/master/Lab%20Assignments/Lab2/Documentation
 
 **Map-Reduce Paradigm**
+https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/MapReduce-Paradigm.PNG
 
 **References**
 http://spark.apache.org/docs/latest/programming-guide.html
