@@ -5,7 +5,8 @@ In this tutorial, I have worked on spark word count i.e. we need to count the nu
 you. hi hi h i hi h i h Hi hello. How are you? I'm good! How about you?
 
 **Output Screenshot**
-https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab1/Documentation/Lab1Output.PNG
+
+![](https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab1/Documentation/Lab1Output.PNG)
 
 **Tools and Technologies used**
 Scala, SBT, IntelliJ
