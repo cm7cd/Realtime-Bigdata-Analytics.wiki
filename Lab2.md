@@ -15,10 +15,16 @@ Student9,87
 Student10,93
 
 **Output Screenshots**
-https://github.com/cm7cd/Realtime-Bigdata-Analytics/tree/master/Lab%20Assignments/Lab2/Documentation
+
+![](https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/Output1.PNG)
+
+![](https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/Output2.PNG)
+
+![](https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/Output3.PNG)
 
 **Map-Reduce Paradigm**
-https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/MapReduce-Paradigm.PNG
+
+![](https://github.com/cm7cd/Realtime-Bigdata-Analytics/blob/master/Lab%20Assignments/Lab2/Documentation/MapReduce-Paradigm.PNG)
 
 **References**
 http://spark.apache.org/docs/latest/programming-guide.html
